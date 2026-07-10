@@ -91,3 +91,4 @@ load_data(target_file,transformed_data)
 log_progress("Load phase Ended") 
   
 log_progress("ETL Job Ended") 
+log_progress("Awesomeeee")
